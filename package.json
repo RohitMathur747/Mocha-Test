@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "chai": "^6.2.1"
+  },
+  "scripts": {
+    "test": "mocha"
+  }
+}
